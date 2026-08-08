@@ -1,0 +1,30 @@
+@charset "utf-8";
+
+#menuss {
+    width: auto;
+    height: auto;
+    background-color: rgb(0, 0, 0);
+}
+
+.menu ul {
+    list-style: none;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.menu li {
+    border-right: 2px solid rgb(170, 170, 170);
+    display: inline-block;
+}
+
+.menu li a:hover {
+    background-color: rgb(16, 0, 37);
+} 
+.menu li a {
+    display: block;
+    padding: 15px 30px;
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+}
